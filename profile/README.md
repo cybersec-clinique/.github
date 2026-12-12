@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  South African cybersecurity, digital forensics and incident response firm.<br>
-  Level 1 B-BBEE &nbsp;·&nbsp; Four ISO certifications &nbsp;·&nbsp; Rosebank, Johannesburg
+  Evidence before opinion.<br>
+  29 specialists &nbsp;·&nbsp; 12 international markets &nbsp;·&nbsp; Level 1 B-BBEE &nbsp;·&nbsp; Rosebank, Johannesburg
 </p>
 
 <br>
@@ -15,7 +15,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cybersec-clinique/.github/master/assets/practices-dark.png">
-    <img src="https://raw.githubusercontent.com/cybersec-clinique/.github/master/assets/practices-light.png" alt="What we do: digital forensics and incident response, threat intelligence, financial systems security, AI security, brand protection, vCISO and compliance." width="880">
+    <img src="https://raw.githubusercontent.com/cybersec-clinique/.github/master/assets/practices-light.png" alt="Six specialist practices: Cyber Defence and Intelligence; Investigations and Response; Security Engineering and Validation; Critical Infrastructure and Resilience; Governance and Technology Assurance; Enterprise Technology and Innovation." width="880">
   </picture>
 </p>
 
