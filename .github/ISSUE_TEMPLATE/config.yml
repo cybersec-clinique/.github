@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/cybersec-clinique/.github/blob/master/SECURITY.md
+    about: Report vulnerabilities privately to info@cybersec-clinique.co.za. Do not open a public issue.
+  - name: CyberSec Clinique
+    url: https://www.cybersec-clinique.co.za
+    about: General enquiries and client support.

@@ -1,0 +1,53 @@
+name: Feature request
+description: Propose a new capability or an improvement.
+title: "[Feature]: "
+labels: ["type: feature", "status: triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include client data, personal information or credentials in this issue.
+  - type: input
+    id: ticket
+    attributes:
+      label: Ticket ID
+      description: The related ticket, if one exists.
+      placeholder: TILO-123
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What need or problem does this address, and for whom?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How will we know it is done?
+      placeholder: |
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: textarea
+    id: security
+    attributes:
+      label: Security and privacy considerations
+      description: Note any effect on access control, data handling, personal information or external integrations.
+    validations:
+      required: false

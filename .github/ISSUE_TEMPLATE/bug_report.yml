@@ -1,0 +1,75 @@
+name: Bug report
+description: Report a defect in this repository.
+title: "[Bug]: "
+labels: ["type: bug", "status: triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not use this form for security vulnerabilities. Report them privately to info@cybersec-clinique.co.za as set out in our security policy.
+        Do not include client data, personal information, credentials or forensic evidence in this issue.
+  - type: input
+    id: ticket
+    attributes:
+      label: Ticket ID
+      description: The related ticket, if one exists.
+      placeholder: TILO-123
+    validations:
+      required: false
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What is wrong, in one or two sentences?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Include error messages or logs with any sensitive values removed.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version, branch or commit
+    validations:
+      required: false
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Local development
+        - Staging
+        - Production
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Critical (service down or data at risk)
+        - High (major function broken, no workaround)
+        - Medium (function impaired, workaround exists)
+        - Low (minor or cosmetic)
+    validations:
+      required: true
