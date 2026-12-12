@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cybersec-clinique/.github/master/assets/hero-dark.png">
-    <img src="https://raw.githubusercontent.com/cybersec-clinique/.github/master/assets/hero-light.png" alt="CyberSec Clinique. See beyond the threat." width="880">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cybersec-clinique/.github/master/assets/hero-dark.png?v=2">
+    <img src="https://raw.githubusercontent.com/cybersec-clinique/.github/master/assets/hero-light.png?v=2" alt="CyberSec Clinique. See beyond the threat." width="880">
   </picture>
 </p>
 
@@ -14,8 +14,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cybersec-clinique/.github/master/assets/practices-dark.png">
-    <img src="https://raw.githubusercontent.com/cybersec-clinique/.github/master/assets/practices-light.png" alt="Six specialist practices: Cyber Defence and Intelligence; Investigations and Response; Security Engineering and Validation; Critical Infrastructure and Resilience; Governance and Technology Assurance; Enterprise Technology and Innovation." width="880">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cybersec-clinique/.github/master/assets/practices-dark.png?v=2">
+    <img src="https://raw.githubusercontent.com/cybersec-clinique/.github/master/assets/practices-light.png?v=2" alt="Six specialist practices: Cyber Defence and Intelligence; Investigations and Response; Security Engineering and Validation; Critical Infrastructure and Resilience; Governance and Technology Assurance; Enterprise Technology and Innovation." width="880">
   </picture>
 </p>
 
